@@ -1,0 +1,18 @@
+[submodule "sf-windows-skill-aiscale"]
+	path = sf-windows-skill-aiscale
+	url = https://github.com/yuht-a/sf-windows-skill-aiscale.git
+[submodule "sf-android-skill-aiscale"]
+	path = sf-android-skill-aiscale
+	url = https://github.com/yuht-a/sf-android-skill-aiscale.git
+[submodule "sf-windows-skill-aidish"]
+	path = sf-windows-skill-aidish
+	url = https://github.com/yuht-a/sf-windows-skill-aidish.git
+[submodule "sf-android-skill-aidish"]
+	path = sf-android-skill-aidish
+	url = https://github.com/yuht-a/sf-android-skill-aidish.git
+[submodule "sf-windows-skill-aibaking"]
+	path = sf-windows-skill-aibaking
+	url = https://github.com/yuht-a/sf-windows-skill-aibaking.git
+[submodule "sf-android-skill-aibaking"]
+	path = sf-android-skill-aibaking
+	url = https://github.com/yuht-a/sf-android-skill-aibaking.git
